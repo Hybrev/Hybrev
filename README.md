@@ -24,6 +24,9 @@ Languages
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
     <img src="https://skillicons.dev/icons?i=html" alt="HTML" />
   </a>
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+  </a>
 </p>
 
 ---
@@ -45,6 +48,9 @@ Frameworks
   <a href="https://tailwindcss.com/" target="_blank">
     <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" />
   </a>
+  <a href="https://laravel.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" />
+  </a>
   <a href="https://unity.com/" target="_blank">
     <img src="https://skillicons.dev/icons?i=unity" alt="Unity" />
   </a>
@@ -65,9 +71,6 @@ Databases
   </a>
   <a href="https://www.sqlite.org/" target="_blank">
     <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" />
-  </a>
-  <a href="https://laravel.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" />
   </a>
 </p>
 
