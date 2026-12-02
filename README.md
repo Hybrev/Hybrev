@@ -66,8 +66,9 @@ Databases
   <a href="https://www.sqlite.org/" target="_blank">
     <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" />
   </a>
-  <a href="https://mariadb.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=mariadb" alt="MariaDB" />
+  <a href="https://laravel.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" />
+  </a>
 </p>
 
 ---
