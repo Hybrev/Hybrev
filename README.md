@@ -1,10 +1,3 @@
-<h1 align="center">Hi, I'm JJ!</h1>
-<h3 align="center">A 🇵🇭 based Software Developer!</h3>
-
----
-
-## 🛠️ Tech Stack
-
 ### Languages
 
 <p>
@@ -31,7 +24,9 @@
   </a>
 </p>
 
-### Frameworks & Technologies
+---
+
+### Frameworks
 
 <p>
   <a href="https://flutter.dev/" target="_blank">
@@ -49,11 +44,6 @@
   <a href="https://unity.com/" target="_blank">
     <img src="https://skillicons.dev/icons?i=unity" alt="Unity" />
   </a>
-</p>
-
-### Databases & Backend
-
-<p>
   <a href="https://firebase.google.com/" target="_blank">
     <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
   </a>
@@ -70,6 +60,8 @@
     <img src="https://skillicons.dev/icons?i=mariadb" alt="MariaDB" />
   </a>
 </p>
+
+---
 
 ### Tools & Platforms
 
