@@ -1,6 +1,8 @@
-### Languages
+<h3 align="center">
+Languages
+</h3>
 
-<p>
+<p align="center">
   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank">
     <img src="https://skillicons.dev/icons?i=cs" alt="C#" />
   </a>
@@ -26,9 +28,11 @@
 
 ---
 
-### Frameworks
+<h3 align="center">
+Frameworks
+</h3>
 
-<p>
+<p align="center">
   <a href="https://flutter.dev/" target="_blank">
     <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
   </a>
@@ -44,10 +48,16 @@
   <a href="https://unity.com/" target="_blank">
     <img src="https://skillicons.dev/icons?i=unity" alt="Unity" />
   </a>
-  <a href="https://firebase.google.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
+</p>
+
+---
+
+<h3 align="center">
+Databases
+</h3>
+
+<p align="center">
+    <a href="https://www.mysql.com/" target="_blank">
     <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
   </a>
   <a href="https://www.postgresql.org/" target="_blank">
@@ -58,14 +68,18 @@
   </a>
   <a href="https://mariadb.org/" target="_blank">
     <img src="https://skillicons.dev/icons?i=mariadb" alt="MariaDB" />
-  </a>
 </p>
 
 ---
 
-### Tools & Platforms
+<h3 align="center">
+  Tools & Platforms
+</h3>
 
-<p>
+<p align="center">
+    <a href="https://firebase.google.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
+  </a>
   <a href="https://aws.amazon.com/" target="_blank">
     <img src="https://skillicons.dev/icons?i=aws" alt="AWS" />
   </a>
